@@ -6,6 +6,6 @@ export default createMiddleware(routing);
 
 export const config = {
   matcher: [
-    "/((?!api|_next|_vercel|insights|profile-guide|har-trace-viewer|informe-ejemplo|sample-report|.*\\..*).*)",
+    "/((?!api|_next|_vercel|insights|profile-guide|image-guide|har-trace-viewer|informe-ejemplo|sample-report|.*\\..*).*)",
   ],
 };
