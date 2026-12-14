@@ -74,6 +74,10 @@ const docs = [
     key: "profile-guide",
     href: "/profile-guide",
   },
+  {
+    key: "image-guide",
+    href: "/image-guide",
+  },
 ];
 
 export default async function ToolsPage({ params }: ToolsPageProps) {

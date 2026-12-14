@@ -225,6 +225,10 @@
       "profile-guide": {
         "title": "Reading a Performance Profile",
         "description": "Interactive field guide to reading the Chrome DevTools Performance panel: network waterfall, flame chart, Bottom-up and Call tree, Frames, CLS, and INP."
+      },
+      "image-guide": {
+        "title": "The Image Element",
+        "description": "Interactive field guide to describing an image to the browser: reserving its space, srcset and sizes, picture and formats, loading and priority, image CDNs, and checking what the browser delivers."
       }
     },
     "secondary": {

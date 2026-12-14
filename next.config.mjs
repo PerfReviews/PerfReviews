@@ -45,6 +45,14 @@ const nextConfig = {
         destination: "https://perf-profile-field-guide.vercel.app/profile-guide/:path*",
       },
       {
+        source: "/image-guide",
+        destination: "https://perf-profile-field-guide.vercel.app/image-guide",
+      },
+      {
+        source: "/image-guide/:path*",
+        destination: "https://perf-profile-field-guide.vercel.app/image-guide/:path*",
+      },
+      {
         source: "/har-trace-viewer",
         destination: "https://har-trace-viewer-web.vercel.app/har-trace-viewer",
       },
