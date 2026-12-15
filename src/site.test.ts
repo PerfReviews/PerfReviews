@@ -63,3 +63,17 @@ describe("absoluteURL and localeURL", () => {
     );
   });
 });
+
+describe("guidePath", () => {
+  it("links the Spanish site to the Spanish guide", async () => {
+    const { guidePath } = await load("https://perf.reviews/");
+
+    expect(guidePath("es", "profile-guide")).toBe("/es/profile-guide");
+  });
+
+  it("links every other locale to the original, in English, without a prefix", async () => {
+    const { guidePath } = await load("https://perf.reviews/");
+
+    expect(guidePath("en", "image-guide")).toBe("/image-guide");
+  });
+});

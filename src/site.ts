@@ -15,3 +15,9 @@ export const absoluteURL = (path: string) => `${siteURL}${path}`;
 
 export const localeURL = (locale: string, path: string) =>
   absoluteURL(`${localePrefix(locale)}${path}`);
+
+// The guides are proxied from their own project, where English is the original,
+// served without a prefix, and Spanish is the translation under /es: the
+// opposite of the site's own convention.
+export const guidePath = (locale: string, guide: string) =>
+  locale === "es" ? `/es/${guide}` : `/${guide}`;
