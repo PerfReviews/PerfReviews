@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/footer";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Container } from "@/components/ui/container";
 import { Icon } from "@/components/ui/icon";
+import { guidePath } from "@/site";
 
 export interface ToolsPageProps {
   params: Promise<{
@@ -70,14 +71,8 @@ const tools = [
 ];
 
 const docs = [
-  {
-    key: "profile-guide",
-    href: "/profile-guide",
-  },
-  {
-    key: "image-guide",
-    href: "/image-guide",
-  },
+  { key: "profile-guide" },
+  { key: "image-guide" },
 ];
 
 export default async function ToolsPage({ params }: ToolsPageProps) {
@@ -176,7 +171,7 @@ export default async function ToolsPage({ params }: ToolsPageProps) {
             <ul className="grid md:grid-cols-2 gap-x-8 gap-y-6">
               {docs.map((doc) => (
                 <li key={doc.key}>
-                  <a href={doc.href} className="group block">
+                  <a href={guidePath(locale, doc.key)} className="group block">
                     <div className="flex items-start gap-2">
                       <h3 className="text-base font-semibold group-hover:text-primary transition-colors">
                         {t(`docs.${doc.key}.title`)}

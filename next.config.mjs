@@ -53,6 +53,22 @@ const nextConfig = {
         destination: "https://perf-profile-field-guide.vercel.app/image-guide/:path*",
       },
       {
+        source: "/es/profile-guide",
+        destination: "https://perf-profile-field-guide.vercel.app/es/profile-guide",
+      },
+      {
+        source: "/es/profile-guide/:path*",
+        destination: "https://perf-profile-field-guide.vercel.app/es/profile-guide/:path*",
+      },
+      {
+        source: "/es/image-guide",
+        destination: "https://perf-profile-field-guide.vercel.app/es/image-guide",
+      },
+      {
+        source: "/es/image-guide/:path*",
+        destination: "https://perf-profile-field-guide.vercel.app/es/image-guide/:path*",
+      },
+      {
         source: "/har-trace-viewer",
         destination: "https://har-trace-viewer-web.vercel.app/har-trace-viewer",
       },
